@@ -131,6 +131,7 @@ namespace TestTekla
                 DataTable profileColumData = getData(sqlColumn, cmd);
 
 
+
                 string sqlTag = "SELECT*FROM Tag";
 
                 DataTable tagData = getData(sqlTag, cmd);
@@ -252,7 +253,15 @@ namespace TestTekla
             {
                 Model myModel = new Model();
                 string path = myModel.GetInfo().ModelPath + "\\";
-                CreateNewProfileFile(path, PList);
+                try
+                {
+                    CreateNewProfileFile(path, PList);
+                }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show("检查截面命名 \n"+ex);
+                    }
+
                 //ShowForm sf = new TestTekla.ShowForm(PList);
                 //sf.ShowDialog();
 
@@ -1367,6 +1376,7 @@ namespace TestTekla
 
                 if (section_type.Contains('H'))
                 {
+
                     double H = Convert.ToDouble(section_size.Split('*')[0]);
                     double W = Convert.ToDouble(section_size.Split('*')[1]);
                     double F = Convert.ToDouble(section_size.Split('*')[2]);
@@ -2100,36 +2110,7 @@ namespace TestTekla
 
         private void button_hole_pipe_Click(object sender, RoutedEventArgs e)
         {
-
-            #region 筛选梁上留设洞口
-            Model myModel = new Model();
-
-            List<Tekla.Structures.Model.Beam> objectToSelectBeam = new List<Tekla.Structures.Model.Beam>();
-
-            ModelObjectSelector selector = new ModelObjectSelector();
-
-            // 获取当前选中的对象
-            ModelObjectEnumerator selectedObjects = selector.GetSelectedObjects();
-
-            // 历遍每个选中的对象
-            while (selectedObjects.MoveNext())
-            {
-                Beam selectedBeam = new Beam();
-                Beam item = selectedObjects.Current as Beam;
-
-                try
-                {
-
-
-                    //ModelObjectEnumerator myEnumHole = myModel.GetModelObjectSelector().GetAllObjectsWithType(Tekla.Structures.Model.ModelObject.ModelObjectEnum.hole);
-
-
-                }
-                catch (Exception ex) { }
-
-            }
-
-            #endregion 筛选梁上洞口
+            //打开路径下文件 HOLE_PIPE_
 
         }
     }
