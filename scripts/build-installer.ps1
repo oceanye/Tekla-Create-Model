@@ -13,6 +13,13 @@ if ((Get-InstallerProperty $projectText 'ProductVersion') -ne $version) { throw 
 $productCode = Get-InstallerProperty $projectText 'ProductCode'
 $upgradeCode = Get-InstallerProperty $projectText 'UpgradeCode'
 $shortCommit = $source.Commit.Substring(0, 12)
+$versionDirectory = Assert-ArtifactPath $repositoryRoot (Join-Path $repositoryRoot "artifacts/setup/Release/$version")
+if (Test-Path -LiteralPath $versionDirectory) {
+    foreach ($existingRelease in Get-ChildItem -LiteralPath $versionDirectory -Filter release.json -Recurse -File) {
+        $existingIdentity = Get-Content -Raw -LiteralPath $existingRelease.FullName | ConvertFrom-Json
+        if ($existingIdentity.gitCommit -ne $source.Commit) { throw "版本 $version 已用于其他提交。请先递增版本，不能复用已发布版本号。" }
+    }
+}
 $destination = Assert-ArtifactPath $repositoryRoot (Join-Path $repositoryRoot "artifacts/setup/Release/$version/$shortCommit")
 if (Test-Path -LiteralPath $destination) { throw "已存在该提交的安装包，拒绝覆盖：$destination" }
 $work = Assert-ArtifactPath $repositoryRoot (Join-Path $repositoryRoot ('artifacts/installer-work/' + [guid]::NewGuid().ToString('N')))
@@ -64,30 +71,21 @@ $projectText = [regex]::Replace($projectText, '("OutputFilename" = "8:)[^"\r\n]+
 $packageCode = '{' + [guid]::NewGuid().ToString().ToUpperInvariant() + '}'
 $projectText = [regex]::Replace($projectText, '"PackageCode" = "8:\{[^}]+\}"', ('"PackageCode" = "8:' + $packageCode + '"'))
 [IO.File]::WriteAllText((Join-Path $work 'CreateModuelSetup.vdproj'), $projectText, [Text.UTF8Encoding]::new($true))
-$temporarySolution = @'
-Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "CreateTeklaModelSetup", "CreateModuelSetup.vdproj", "{6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}"
-EndProject
-Global
-    GlobalSection(SolutionConfigurationPlatforms) = preSolution
-        Release|Any CPU = Release|Any CPU
-    EndGlobalSection
-    GlobalSection(ProjectConfigurationPlatforms) = postSolution
-        {6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}.Release|Any CPU.ActiveCfg = Release
-        {6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}.Release|Any CPU.Build.0 = Release
-    EndGlobalSection
-EndGlobal
-'@
+$temporarySolution = Get-Content -Raw -LiteralPath (Join-Path $repositoryRoot 'Tekla-Create-Model.sln')
+$temporarySolution = $temporarySolution.Replace('CreateModuel\Tekla_Model-Create_Tekla_Model.csproj', $applicationProject)
+$temporarySolution = $temporarySolution.Replace('CreateModuelSetup\CreateModuelSetup.vdproj', 'CreateModuelSetup.vdproj')
+# Keep the solution platform definition, but package the already-frozen payload only.
+$temporarySolution = [regex]::Replace($temporarySolution, '(?ms)^\s*ProjectSection\(ProjectDependencies\).*?EndProjectSection\r?\n', '')
+$temporarySolution = [regex]::Replace($temporarySolution, '(?m)^.*\{A073F518-1013-4A07-9F37-6DE6C35A93DE\}.*Build\.0.*\r?\n', '')
 $solutionPath = Join-Path $work 'Installer.sln'
-Set-Content -LiteralPath $solutionPath -Value $temporarySolution -Encoding utf8
+[IO.File]::WriteAllText($solutionPath, $temporarySolution, [Text.UTF8Encoding]::new($true))
 Push-Location (Split-Path -Parent $setupTool)
 try { & $setupTool; $toolExit = $LASTEXITCODE } finally { Pop-Location }
 if ($toolExit -ne 0) { throw 'Could not configure Visual Studio command-line installer builds.' }
 $logs = Join-Path $repositoryRoot 'artifacts/logs'
 New-Item -ItemType Directory -Path $logs -Force | Out-Null
 $logPath = Join-Path $logs "setup-$version-$shortCommit.log"
-& $devenv $solutionPath /Rebuild 'Release|Any CPU' /Out $logPath
+& $devenv $solutionPath /Rebuild 'Release|Any CPU' /Project CreateTeklaModelSetup /ProjectConfig Release /Out $logPath
 if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $msiPath) -or -not (Test-Path -LiteralPath (Join-Path $package 'setup.exe'))) {
     throw "MSI/bootstrapper were not produced successfully. See $logPath"
 }
