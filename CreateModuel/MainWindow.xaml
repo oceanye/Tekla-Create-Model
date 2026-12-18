@@ -1,4 +1,4 @@
-﻿<Window x:Class="TestTekla.MainWindow"
+<Window x:Class="TestTekla.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -33,8 +33,8 @@
                     </ComboBox>
                     <Label x:Name="label" Content="梁中心线是否偏移：" HorizontalAlignment="Left" Margin="19,23,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
                     <CheckBox x:Name="checkbox_PIP_CENTRE" Content="圆管支撑调整为中心对齐" HorizontalAlignment="Left" Margin="19,70,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
-                    <TextBox x:Name="Output_Text" Height="106" Margin="17,295,0,0" TextWrapping="Wrap" VerticalAlignment="Top" TextChanged="Output_Text_TextChanged" IsReadOnly="True" HorizontalAlignment="Left" Width="439" Grid.ColumnSpan="3"/>
-                    <Label Content="模型信息" HorizontalAlignment="Left" Margin="19,250,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.54,2.064"/>
+                    <TextBox x:Name="Output_Text" Height="106" Margin="17,334,0,0" TextWrapping="Wrap" VerticalAlignment="Top" TextChanged="Output_Text_TextChanged" IsReadOnly="True" HorizontalAlignment="Left" Width="439" Grid.ColumnSpan="3"/>
+                    <Label Content="模型信息" HorizontalAlignment="Left" Margin="19,308,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.54,2.064"/>
                     <ComboBox x:Name="combox_mat_column" HorizontalAlignment="Left" Height="21" Margin="53,102,0,0" VerticalAlignment="Top" Width="78" SelectionChanged="ComboBox_SelectionChanged_1" Grid.Column="1"/>
                     <Label x:Name="label_Copy" Content="默认&#xA;材料强度" HorizontalAlignment="Left" Margin="19,90,0,0" VerticalAlignment="Top"/>
                     <Label x:Name="label_Copy1" Content="柱" HorizontalAlignment="Left" Margin="26,98,0,0" VerticalAlignment="Top" Grid.Column="1"/>
@@ -45,44 +45,33 @@
                     <Label Content="构件颜色(等级）" HorizontalAlignment="Left" Margin="19,181,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.54,2.064" Grid.ColumnSpan="2"/>
                     <ComboBox x:Name="combo_color" HorizontalAlignment="Left" Margin="53,181,0,0" VerticalAlignment="Top" Width="120" Grid.Column="1"/>
                     <Button x:Name="SelectPEC" Content="选择生成PEC" HorizontalAlignment="Left" Height="33" Margin="10,177,0,0" VerticalAlignment="Top" Width="105" Click="SelectPEC_Click" Grid.Column="2"/>
-                    <Button x:Name="button_hole_pipe" Content="修改套管尺寸" HorizontalAlignment="Left" Margin="10,67,0,0" VerticalAlignment="Top" Height="22" Width="81" Click="button_hole_pipe_Click" Grid.Column="2"/>
+                    <Button x:Name="button_hole_pipe" Content="修改套管尺寸" HorizontalAlignment="Left" Margin="10,67,0,0" VerticalAlignment="Top" Height="22" Width="81" Click="button_hole_pipe_Click" Grid.Column="2" IsEnabled="False" ToolTip="暂不支持修改套管尺寸"/>
                     <CheckBox x:Name="chkbox_hole_pipe" Grid.Column="1" Content="生成圆洞套管" HorizontalAlignment="Left" Margin="122,70,0,0" VerticalAlignment="Top"/>
-                    <Label Grid.Column="1" Content="竖向分布筋" HorizontalAlignment="Left" Margin="99,239,0,0" VerticalAlignment="Top"/>
-                    <Label Grid.Column="1" Content="水平分布筋" HorizontalAlignment="Left" Margin="98,263,0,0" VerticalAlignment="Top"/>
-                    <TextBox x:Name="RG_V_TextBox" Grid.Column="1" HorizontalAlignment="Left" Height="16" Margin="190,248,0,0" TextWrapping="Wrap" Text="10" VerticalAlignment="Top" Width="38"/>
-                    <TextBox x:Name="RG_V_Sp_TextBox" Grid.Column="2" HorizontalAlignment="Left" Height="16" Margin="22,271,0,0" TextWrapping="Wrap" Text="100" VerticalAlignment="Top" Width="41"/>
-                    <Grid Grid.ColumnSpan="3">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="83*"/>
-                            <ColumnDefinition Width="239*"/>
-                            <ColumnDefinition Width="151*"/>
-                        </Grid.ColumnDefinitions>
-                        <Button x:Name="button1" Content="生成模型" HorizontalAlignment="Left" Margin="29,22,0,0" VerticalAlignment="Top" Width="106" Height="28" Click="button_Click" Grid.Column="2"/>
-                        <ComboBox x:Name="comboBox1" HorizontalAlignment="Left" Margin="73,23,0,0" VerticalAlignment="Top" Width="120" SelectedIndex="1" SelectionChanged="comboBox_SelectionChanged" IsEnabled="False" Grid.Column="1">
-                            <ComboBoxItem Content="是"/>
-                            <ComboBoxItem Content="否"/>
-                        </ComboBox>
-                        <Label x:Name="label1" Content="梁中心线是否偏移：" HorizontalAlignment="Left" Margin="19,23,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
-                        <CheckBox x:Name="checkbox_PIP_CENTRE1" Content="圆管支撑调整为中心对齐" HorizontalAlignment="Left" Margin="19,70,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
-                        <TextBox x:Name="Output_Text1" Height="106" Margin="17,295,0,0" TextWrapping="Wrap" VerticalAlignment="Top" TextChanged="Output_Text_TextChanged" IsReadOnly="True" HorizontalAlignment="Left" Width="439" Grid.ColumnSpan="3"/>
-                        <Label Content="模型信息" HorizontalAlignment="Left" Margin="19,250,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.54,2.064"/>
-                        <ComboBox x:Name="combox_mat_column1" HorizontalAlignment="Left" Height="21" Margin="53,102,0,0" VerticalAlignment="Top" Width="78" SelectionChanged="ComboBox_SelectionChanged_1" Grid.Column="1"/>
-                        <Label x:Name="label_Copy3" Content="默认&#xA;材料强度" HorizontalAlignment="Left" Margin="19,90,0,0" VerticalAlignment="Top"/>
-                        <Label x:Name="label_Copy4" Content="柱" HorizontalAlignment="Left" Margin="26,98,0,0" VerticalAlignment="Top" Grid.Column="1"/>
-                        <ComboBox x:Name="combox_mat_beam1" HorizontalAlignment="Left" Margin="200,106,0,0" VerticalAlignment="Top" Width="77" SelectionChanged="combox_mat_beam_SelectionChanged" Grid.Column="1" Grid.ColumnSpan="2"/>
-                        <Label x:Name="label_Copy5" Content="梁" HorizontalAlignment="Left" Margin="168,102,0,0" VerticalAlignment="Top" Grid.Column="1"/>
-                        <Button x:Name="Button_AddMaterial1" Content="增加钢材型号" HorizontalAlignment="Left" Margin="19,145,0,0" VerticalAlignment="Top" Width="75" Click="Button_Click_1" Grid.ColumnSpan="2"/>
-                        <TextBox x:Name="MaterialTextBox1" HorizontalAlignment="Left" Height="23" Margin="53,145,0,0" TextWrapping="Wrap" Text="Q355B" VerticalAlignment="Top" Width="78" Grid.Column="1"/>
-                        <Label Content="构件颜色(等级）" HorizontalAlignment="Left" Margin="19,181,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.54,2.064" Grid.ColumnSpan="2"/>
-                        <ComboBox x:Name="combo_color1" HorizontalAlignment="Left" Margin="53,181,0,0" VerticalAlignment="Top" Width="120" Grid.Column="1"/>
-                        <Button x:Name="SelectPEC1" Content="选择生成PEC" HorizontalAlignment="Left" Height="33" Margin="10,177,0,0" VerticalAlignment="Top" Width="105" Click="SelectPEC_Click" Grid.Column="2"/>
-                        <Button x:Name="button_hole_pipe1" Content="修改套管尺寸" HorizontalAlignment="Left" Margin="10,67,0,0" VerticalAlignment="Top" Height="22" Width="81" Click="button_hole_pipe_Click" Grid.Column="2"/>
-                        <CheckBox x:Name="chkbox_hole_pipe1" Grid.Column="1" Content="生成圆洞套管" HorizontalAlignment="Left" Margin="122,70,0,0" VerticalAlignment="Top"/>
-                        <Label Grid.Column="1" Content="竖向分布筋" HorizontalAlignment="Left" Margin="99,239,0,0" VerticalAlignment="Top"/>
-                        <Label Grid.Column="1" Content="水平分布筋" HorizontalAlignment="Left" Margin="98,263,0,0" VerticalAlignment="Top"/>
-                        <TextBox x:Name="RG_H_TextBox" Grid.Column="1" HorizontalAlignment="Left" Height="16" Margin="190,271,0,0" TextWrapping="Wrap" Text="11" VerticalAlignment="Top" Width="38"/>
-                        <TextBox x:Name="RG_H_Sp_TextBox" Grid.Column="2" HorizontalAlignment="Left" Height="16" Margin="74,268,0,0" TextWrapping="Wrap" Text="101" VerticalAlignment="Top" Width="41"/>
-                    </Grid>
+                    <GroupBox Header="PEC 分布筋（mm）" Grid.ColumnSpan="3" HorizontalAlignment="Left" Margin="18,215,0,0" VerticalAlignment="Top" Width="438" Height="90">
+                        <Grid Margin="8,0,8,4">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="100"/>
+                                <ColumnDefinition Width="45"/>
+                                <ColumnDefinition Width="65"/>
+                                <ColumnDefinition Width="60"/>
+                                <ColumnDefinition Width="65"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="30"/>
+                                <RowDefinition Height="30"/>
+                            </Grid.RowDefinitions>
+                            <Label Content="竖向分布筋"/>
+                            <Label Content="直径" Grid.Column="1"/>
+                            <TextBox x:Name="RG_V_TextBox" Grid.Column="2" Text="10" Margin="0,4"/>
+                            <Label Content="间距" Grid.Column="3"/>
+                            <TextBox x:Name="RG_V_Sp_TextBox" Grid.Column="4" Text="100" Margin="0,4"/>
+                            <Label Content="水平分布筋" Grid.Row="1"/>
+                            <Label Content="直径" Grid.Row="1" Grid.Column="1"/>
+                            <TextBox x:Name="RG_H_TextBox" Grid.Row="1" Grid.Column="2" Text="11" Margin="0,4"/>
+                            <Label Content="间距" Grid.Row="1" Grid.Column="3"/>
+                            <TextBox x:Name="RG_H_Sp_TextBox" Grid.Row="1" Grid.Column="4" Text="101" Margin="0,4"/>
+                        </Grid>
+                    </GroupBox>
                 </Grid>
             </TabItem>
             <TabItem Header="PEC剪力墙" Margin="118,-2,-236,0">
