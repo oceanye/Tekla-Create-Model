@@ -49,6 +49,13 @@ namespace TestTekla
 
             InitializeComponent();
 
+            var assembly = typeof(MainWindow).Assembly;
+            var identity = (System.Reflection.AssemblyInformationalVersionAttribute)Attribute.GetCustomAttribute(
+                assembly, typeof(System.Reflection.AssemblyInformationalVersionAttribute));
+            Title = "生成模型 V" + assembly.GetName().Version.ToString(3);
+            if (identity != null)
+                ToolTip = "构建版本：" + identity.InformationalVersion;
+
             Refresh_Material_List();
 
             //combo_color增加两个选项("根据截面区分", "根据梁柱区分")，默认选择 根据截面
@@ -260,9 +267,6 @@ namespace TestTekla
                     MessageBox.Show("检查截面命名 \n" + ex.Message);
                     return;
                 }
-
-                //ShowForm sf = new TestTekla.ShowForm(PList);
-                //sf.ShowDialog();
 
                 //  如果原有截面库不完全，提示重新导入截面
                 DialogResult result = System.Windows.Forms.MessageBox.Show("截面缺失，请重新导入工程文件下:截面文件.lis", "提示", MessageBoxButtons.OK, MessageBoxIcon.Question);

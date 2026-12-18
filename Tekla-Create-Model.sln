@@ -6,6 +6,9 @@ MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tekla_Model-Create_Tekla_Model", "CreateModuel\Tekla_Model-Create_Tekla_Model.csproj", "{A073F518-1013-4A07-9F37-6DE6C35A93DE}"
 EndProject
 Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "CreateTeklaModelSetup", "CreateModuelSetup\CreateModuelSetup.vdproj", "{6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}"
+	ProjectSection(ProjectDependencies) = postProject
+		{A073F518-1013-4A07-9F37-6DE6C35A93DE} = {A073F518-1013-4A07-9F37-6DE6C35A93DE}
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -18,8 +21,8 @@ Global
 		{A073F518-1013-4A07-9F37-6DE6C35A93DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A073F518-1013-4A07-9F37-6DE6C35A93DE}.Release|Any CPU.Build.0 = Release|Any CPU
 		{6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}.Debug|Any CPU.ActiveCfg = Debug
-		{6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}.Debug|Any CPU.Build.0 = Debug
 		{6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}.Release|Any CPU.ActiveCfg = Release
+		{6A3D9CE3-4C7B-424A-9303-9B1D443CC40F}.Release|Any CPU.Build.0 = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

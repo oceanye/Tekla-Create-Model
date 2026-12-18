@@ -2,6 +2,14 @@
 
 用于将 Revit 导出数据导入 Tekla，并创建梁柱、PEC 构件和套管的 Windows 桌面工具。
 
+版本以 `build/Version.props` 为准。解决方案入口为 `Tekla-Create-Model.sln`；CNC 已独立，其旧源码目录 `TestTekla/` 和旧安装包 `CreateTeklaCNCSetup/` 已清理。当前建模程序保留原有命名空间以避免无关改动。
+
+## 安装包与溯源
+
+使用 `pwsh -File scripts/build-installer.ps1` 生成正式安装包。输出统一到 `artifacts/setup/Release/<版本>/<提交>/`，包含 MSI、setup.exe、release.json 和 SHA256SUMS.txt。安装工程目录不再混放安装包。
+
+打包要求所有源码已提交，并核验 MSI 内每个文件与本次构建一致。安装后可在程序目录的 `build-info.json` 查看版本、完整 Git 提交和构建时间。后续用 `pwsh -File scripts/set-version.ps1 -Version 3.9.13` 统一递增版本，测试并提交后再打包。完整说明见 [安装工程说明](CreateModuelSetup/README.md)。
+
 ## 构建与检查
 
 - Windows x64、Visual Studio 2022 的“.NET 桌面开发”组件及 .NET Framework 4.7.2 开发包。
@@ -18,6 +26,7 @@ $msbuild = & $vswhere -latest -products '*' -requires Microsoft.Component.MSBuil
 & $msbuild CreateModuel/Tekla_Model-Create_Tekla_Model.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCPU /v:minimal
 ./tests/run-tests.ps1
 ./tests/run-dependency-smoke.ps1
+./tests/test-release-tools.ps1
 ```
 
 应用输出为 `CreateModuel/bin/Release/CreateModuel.exe`。以上命令构建应用本身；`.vdproj` 安装包还需 Visual Studio Installer Projects 扩展。运行建模功能前需打开匹配版本的 Tekla 模型，并准备应用所需的 Revit 导出数据库。
@@ -38,4 +47,4 @@ $msbuild = & $vswhere -latest -products '*' -requires Microsoft.Component.MSBuil
 - 截面文件生成失败后会立即停止本次导入，并释放文件句柄，避免继续提示导入不完整文件。
 - 当前应用的 SharpZipLib 从 1.3.2 更新至兼容 .NET Framework 的 1.3.3，以修复 NuGet 审计检出的路径遍历问题，参见 [修复公告](https://github.com/advisories/GHSA-m22m-h4rf-pwq3)。
 
-间距分布类型参照 [Tekla API 定义](https://developer.tekla.com/doc/tekla-structures/2026/base-rebar-group-rebar-group-spacing-type-enum-enumeration-70811)，并使用本机 Tekla 2016 SDK 编译验证。本次检查未执行真实模型写入或安装包构建。
+间距分布类型参照 [Tekla API 定义](https://developer.tekla.com/doc/tekla-structures/2026/base-rebar-group-rebar-group-spacing-type-enum-enumeration-70811)，并使用本机 Tekla 2016 SDK 编译验证。未执行真实模型写入；安装包验证包括管理提取和文件校验，不会在本机安装产品。

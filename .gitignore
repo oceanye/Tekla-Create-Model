@@ -43,6 +43,18 @@ dlldata.c
 # DNX
 project.lock.json
 artifacts/
+*_wpftmp.csproj
+
+# Installer packages belong in artifacts/, never beside source files.
+*.msi
+*.cab
+CreateModuelSetup/setup.exe
+CreateModuelSetup/*.rar
+CreateModuelSetup/*.zip
+
+# Version/build scripts are source code, despite the generic build/ ignore rule.
+!/build/
+!/build/**
 
 *_i.c
 *_p.c

@@ -15,26 +15,98 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_169DEB1332BE9C67B2E193319BBC3AF7"
-        "OwnerKey" = "8:_F2BA12719BC82B7A6C77950E59465FE6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_169DEB1332BE9C67B2E193319BBC3AF7"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_26095DA8F26544D08B28A55789F5A25C"
+        "MsmKey" = "8:_A2BF22DC5DE65E6DAD9276603002A7EE"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_3AEC7DBF048CAB390514405B433971B7"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
+        "MsmKey" = "8:_2A4F4123462E5A26AD40EC6F5E6A4F98"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_61D12B9C406459F0A24EE2D828FC6DEA"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_589C9229E2A15B79A6F9F26B461F34D4"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_101DDA5E80F2580CA52DBF3A30B448AB"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_1FB2715C6A0A5748BD2275DFAD55A6A0"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_FFC945315DF05B4ABC5BDF4D5A4CF501"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_851BE606BC9A5212985CEFD9CCFF2603"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_7B78A312B1DD5057A0AA8B68474B61AA"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_261A517DF0085ABDBB68FB88BA5DF054"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_C96F6FB90F9651749D7A2F8DB88AF3CB"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_CCDF6872268859CE985AE1169F96F484"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_543E8837A03952068B5005E632DE5FE2"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_921EDD2B94385615842EEFCCCEED89C5"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_A5AC8B1205E25B45936965EBB6CC4843"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_30743C9A692D53F096D288A5B5649152"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
@@ -45,592 +117,20 @@
         }
         "Entry"
         {
-        "MsmKey" = "8:_49CF7A780F595C3497DBC4D5418F9FA8"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_49CF7A780F595C3497DBC4D5418F9FA8"
-        "OwnerKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_49CF7A780F595C3497DBC4D5418F9FA8"
-        "OwnerKey" = "8:_AC7B5A63819D98D901E315D8A2D21A18"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_49CF7A780F595C3497DBC4D5418F9FA8"
-        "OwnerKey" = "8:_60E4B50790F40091F725742DE2A0AEE8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_560BABCF49FA54127650FC3169F633CA"
-        "OwnerKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_560BABCF49FA54127650FC3169F633CA"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_58A8AF08171B2D42EA4CBEA718519C03"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_58A8AF08171B2D42EA4CBEA718519C03"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_60E4B50790F40091F725742DE2A0AEE8"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_60E4B50790F40091F725742DE2A0AEE8"
-        "OwnerKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_65B29A29BFF73F645B9F1DEA46FF29A8"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_65B29A29BFF73F645B9F1DEA46FF29A8"
-        "OwnerKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-
-        "MsmKey" = "8:_65B29A29BFF73F645B9F1DEA46FF29A8"
-        "OwnerKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "OwnerKey" = "8:_C075CFA5861106F620DFE4204473E51F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
-        "OwnerKey" = "8:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
-        "OwnerKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
-        "OwnerKey" = "8:_AC7B5A63819D98D901E315D8A2D21A18"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
-        "OwnerKey" = "8:_60E4B50790F40091F725742DE2A0AEE8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
-        "OwnerKey" = "8:_60E4B50790F40091F725742DE2A0AEE8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
-        "OwnerKey" = "8:_49CF7A780F595C3497DBC4D5418F9FA8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_796F1B15615DAB3B132C4FCC169B086F"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_796F1B15615DAB3B132C4FCC169B086F"
-        "OwnerKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "OwnerKey" = "8:_E4B4A3F4A8EF140C28BC10AA4716BB1E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "OwnerKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "OwnerKey" = "8:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "OwnerKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "OwnerKey" = "8:_C075CFA5861106F620DFE4204473E51F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "OwnerKey" = "8:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_9D3C3A37D1055B448F376B6D713261F8"
-        "OwnerKey" = "8:_58A8AF08171B2D42EA4CBEA718519C03"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "OwnerKey" = "8:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_9D3C3A37D1055B448F376B6D713261F8"
-        "OwnerKey" = "8:_58A8AF08171B2D42EA4CBEA718519C03"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_9D3C3A37D1055B448F376B6D713261F8"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_A64AFDFBE0E57ADDF9E1C1A56B12593E"
-        "OwnerKey" = "8:_AC7B5A63819D98D901E315D8A2D21A18"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_A64AFDFBE0E57ADDF9E1C1A56B12593E"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_AC7B5A63819D98D901E315D8A2D21A18"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_AC7B5A63819D98D901E315D8A2D21A18"
-        "OwnerKey" = "8:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_C075CFA5861106F620DFE4204473E51F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_E4B4A3F4A8EF140C28BC10AA4716BB1E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_BFF6CD76235C9D0DF4B01B983BB80962"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_BFF6CD76235C9D0DF4B01B983BB80962"
-        "OwnerKey" = "8:_81E3DCF4C98CBC1FA117EB2622CA0C7F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_BFF6CD76235C9D0DF4B01B983BB80962"
-        "OwnerKey" = "8:_F2BA12719BC82B7A6C77950E59465FE6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_C075CFA5861106F620DFE4204473E51F"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_D1FF698A984C12B128DE9844F91CB0FE"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_E04B1471B62F71718AFA561960EF6409"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_E04B1471B62F71718AFA561960EF6409"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_E04B1471B62F71718AFA561960EF6409"
-        "OwnerKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_E4B4A3F4A8EF140C28BC10AA4716BB1E"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_F2BA12719BC82B7A6C77950E59465FE6"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "OwnerKey" = "8:_C075CFA5861106F620DFE4204473E51F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_FD8D37048519EDB9CA7D907E672AA48F"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_FD8D37048519EDB9CA7D907E672AA48F"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_FEE325FC0FEC41D080699B49DBF272FB"
+        "MsmKey" = "8:_FADDFEAF543D5AB5ADEFA9C414B13F26"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_751BD3796AF5B1566388987F9A0FB4D0"
+        "MsmKey" = "8:_7A73234F3FD1579CAF3FE218F0A52491"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_FD8D37048519EDB9CA7D907E672AA48F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_E04B1471B62F71718AFA561960EF6409"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_9D3C3A37D1055B448F376B6D713261F8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_7517B693CC47E736DACC56343AA4F69E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_65B29A29BFF73F645B9F1DEA46FF29A8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_60E4B50790F40091F725742DE2A0AEE8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_58A8AF08171B2D42EA4CBEA718519C03"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_49CF7A780F595C3497DBC4D5418F9FA8"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_4222715FF06A4DA2B912DB7B90D81693"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_2A54FC3E401A0FEF43E2EB91319EAD90"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_7A636CE567345A6903B8BA5880D0C50F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_BC21D2A3E67E4B8F47ACA4F045F5EF8F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_D92535FFDC692CB1C448F1261425F765"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_9FF6AE4EE3E65C25466895338A169F63"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_3B4ACE941297DA828A060C12EAD5F75F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_D0EDE937BB3304281BCB1215F3904B30"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_957BE4600E5A0267E2E5DE2DDA206FD9"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_C075CFA5861106F620DFE4204473E51F"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_F880BC4628DC146D31F990CAD48C3939"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_560BABCF49FA54127650FC3169F633CA"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_E4B4A3F4A8EF140C28BC10AA4716BB1E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_7AF8B346F42156BED946A35B0783EC81"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_AC7B5A63819D98D901E315D8A2D21A18"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_A64AFDFBE0E57ADDF9E1C1A56B12593E"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_3AEC7DBF048CAB390514405B433971B7"
+        "MsmKey" = "8:_7647610F6AF95A50AD048E9C566D53BB"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
     }
@@ -641,7 +141,7 @@
         "DisplayName" = "8:Debug"
         "IsDebugOnly" = "11:TRUE"
         "IsReleaseOnly" = "11:FALSE"
-        "OutputFilename" = "8:Debug\\CreateTeklaModelSetup.msi"
+        "OutputFilename" = "8:..\\artifacts\\installer-work\\Debug\\CreateTeklaModel-3.9.12-x64.msi"
         "PackageFilesAs" = "3:2"
         "PackageFileSize" = "3:-2147483648"
         "CabType" = "3:1"
@@ -660,20 +160,10 @@
             "ComponentsUrl" = "8:"
                 "Items"
                 {
-                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.5"
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
                     {
-                    "Name" = "8:Microsoft .NET Framework 4.5 (x86 和 x64)"
-                    "ProductCode" = "8:.NETFramework,Version=v4.5"
-                    }
-                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.5.1"
-                    {
-                    "Name" = "8:Microsoft .NET Framework 4.5.1 (x86 和 x64)"
-                    "ProductCode" = "8:.NETFramework,Version=v4.5.1"
-                    }
-                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.5.2"
-                    {
-                    "Name" = "8:Microsoft .NET Framework 4.5.2 (x86 和 x64)"
-                    "ProductCode" = "8:.NETFramework,Version=v4.5.2"
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
                     }
                 }
             }
@@ -683,7 +173,7 @@
         "DisplayName" = "8:Release"
         "IsDebugOnly" = "11:FALSE"
         "IsReleaseOnly" = "11:TRUE"
-        "OutputFilename" = "8:Release\\CreateModuelSetup.msi"
+        "OutputFilename" = "8:..\\artifacts\\installer-work\\Release\\CreateTeklaModel-3.9.12-x64.msi"
         "PackageFilesAs" = "3:2"
         "PackageFileSize" = "3:-2147483648"
         "CabType" = "3:1"
@@ -730,29 +220,18 @@
                 {
                 "Name" = "8:.NET Framework"
                 "Message" = "8:[VSDNETMSG]"
-                "FrameworkVersion" = "8:v4.5     "
-                "AllowLaterVersions" = "11:FALSE"
+                "FrameworkVersion" = "8:.NETFramework,Version=v4.7.2"
+                "AllowLaterVersions" = "11:TRUE"
                 "InstallUrl" = "8:http://go.microsoft.com/fwlink/?LinkId=395269"
                 }
             }
         }
         "File"
         {
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_169DEB1332BE9C67B2E193319BBC3AF7"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_A2BF22DC5DE65E6DAD9276603002A7EE"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:NPOI.OpenXmlFormats, Version=2.5.5.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_169DEB1332BE9C67B2E193319BBC3AF7"
-                    {
-                    "Name" = "8:NPOI.OpenXmlFormats.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:NPOI.OpenXmlFormats.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\BouncyCastle.Crypto.dll"
+            "TargetName" = "8:BouncyCastle.Crypto.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -760,26 +239,6 @@
             "Vital" = "11:TRUE"
             "ReadOnly" = "11:FALSE"
             "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_26095DA8F26544D08B28A55789F5A25C"
-            {
-            "SourcePath" = "8:C:\\Windows\\System32\\msiexec.exe"
-            "TargetName" = "8:卸载程序.exe"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:TRUE"
             "System" = "11:FALSE"
             "Permanent" = "11:FALSE"
             "SharedLegacy" = "11:FALSE"
@@ -789,21 +248,10 @@
             "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_3AEC7DBF048CAB390514405B433971B7"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_2A4F4123462E5A26AD40EC6F5E6A4F98"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
-                "ScatterAssemblies"
-                {
-                    "_3AEC7DBF048CAB390514405B433971B7"
-                    {
-                    "Name" = "8:System.Net.Http.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:System.Net.Http.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\ICSharpCode.SharpZipLib.dll"
+            "TargetName" = "8:ICSharpCode.SharpZipLib.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -817,24 +265,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_49CF7A780F595C3497DBC4D5418F9FA8"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_61D12B9C406459F0A24EE2D828FC6DEA"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Common.Geometry, Version=4.5.3.0, Culture=neutral, PublicKeyToken=93c0f7e4f1ca9619, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_49CF7A780F595C3497DBC4D5418F9FA8"
-                    {
-                    "Name" = "8:Tekla.Common.Geometry.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Common.Geometry.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\NPOI.dll"
+            "TargetName" = "8:NPOI.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -848,24 +285,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_560BABCF49FA54127650FC3169F633CA"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_589C9229E2A15B79A6F9F26B461F34D4"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Technology.Scripting.Plugins, Version=5.3.0.0, Culture=neutral, PublicKeyToken=a70cba4ef557ee03, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_560BABCF49FA54127650FC3169F633CA"
-                    {
-                    "Name" = "8:Tekla.Technology.Scripting.Plugins.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Technology.Scripting.Plugins.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\NPOI.OOXML.dll"
+            "TargetName" = "8:NPOI.OOXML.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -879,24 +305,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_58A8AF08171B2D42EA4CBEA718519C03"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_101DDA5E80F2580CA52DBF3A30B448AB"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Technology.MsgLib, Version=2.1.0.14283, Culture=neutral, PublicKeyToken=a70cba4ef557ee03, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_58A8AF08171B2D42EA4CBEA718519C03"
-                    {
-                    "Name" = "8:Tekla.Technology.MsgLib.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Technology.MsgLib.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\NPOI.OpenXml4Net.dll"
+            "TargetName" = "8:NPOI.OpenXml4Net.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -910,24 +325,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_60E4B50790F40091F725742DE2A0AEE8"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1FB2715C6A0A5748BD2275DFAD55A6A0"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Common.Geometry.Shapes, Version=4.5.0.0, Culture=neutral, PublicKeyToken=93c0f7e4f1ca9619, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_60E4B50790F40091F725742DE2A0AEE8"
-                    {
-                    "Name" = "8:Tekla.Common.Geometry.Shapes.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Common.Geometry.Shapes.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\NPOI.OpenXmlFormats.dll"
+            "TargetName" = "8:NPOI.OpenXmlFormats.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -941,24 +345,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_702CFAEDFEA06611180D8CC4D83D3B84"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_FFC945315DF05B4ABC5BDF4D5A4CF501"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Technology.Scripting, Version=5.0.0.0, Culture=neutral, PublicKeyToken=a70cba4ef557ee03, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_702CFAEDFEA06611180D8CC4D83D3B84"
-                    {
-                    "Name" = "8:Tekla.Technology.Scripting.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Technology.Scripting.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\System.Data.SQLite.dll"
+            "TargetName" = "8:System.Data.SQLite.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -972,24 +365,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_72AEFDE1BC88CC8BF87FECD6BC68CA56"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_851BE606BC9A5212985CEFD9CCFF2603"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:ICSharpCode.SharpZipLib, Version=1.3.2.10, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_72AEFDE1BC88CC8BF87FECD6BC68CA56"
-                    {
-                    "Name" = "8:ICSharpCode.SharpZipLib.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:ICSharpCode.SharpZipLib.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.BIM.Geometry.dll"
+            "TargetName" = "8:Tekla.BIM.Geometry.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1003,24 +385,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_734797184779BF76EB16463DF85CEF43"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_7B78A312B1DD5057A0AA8B68474B61AA"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:BouncyCastle.Crypto, Version=1.8.9.0, Culture=neutral, PublicKeyToken=0e99375e54769942, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_734797184779BF76EB16463DF85CEF43"
-                    {
-                    "Name" = "8:BouncyCastle.Crypto.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:BouncyCastle.Crypto.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.BIM.Utilities.dll"
+            "TargetName" = "8:Tekla.BIM.Utilities.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1034,24 +405,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_7517B693CC47E736DACC56343AA4F69E"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_261A517DF0085ABDBB68FB88BA5DF054"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures.Dialog, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_7517B693CC47E736DACC56343AA4F69E"
-                    {
-                    "Name" = "8:Tekla.Structures.Dialog.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.Dialog.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.Structures.Catalogs.dll"
+            "TargetName" = "8:Tekla.Structures.Catalogs.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1065,24 +425,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_751BD3796AF5B1566388987F9A0FB4D0"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_C96F6FB90F9651749D7A2F8DB88AF3CB"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Common.Geometry.Primitives, Version=4.5.0.0, Culture=neutral, PublicKeyToken=93c0f7e4f1ca9619, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_751BD3796AF5B1566388987F9A0FB4D0"
-                    {
-                    "Name" = "8:Tekla.Common.Geometry.Primitives.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Common.Geometry.Primitives.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.Structures.dll"
+            "TargetName" = "8:Tekla.Structures.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1096,24 +445,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_796F1B15615DAB3B132C4FCC169B086F"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_CCDF6872268859CE985AE1169F96F484"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Newtonsoft.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_796F1B15615DAB3B132C4FCC169B086F"
-                    {
-                    "Name" = "8:Newtonsoft.Json.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Newtonsoft.Json.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.Structures.Drawing.dll"
+            "TargetName" = "8:Tekla.Structures.Drawing.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1127,24 +465,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_7AF8B346F42156BED946A35B0783EC81"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_543E8837A03952068B5005E632DE5FE2"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_7AF8B346F42156BED946A35B0783EC81"
-                    {
-                    "Name" = "8:Tekla.Structures.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.Structures.Geometry3d.Compatibility.dll"
+            "TargetName" = "8:Tekla.Structures.Geometry3d.Compatibility.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1158,24 +485,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_81E3DCF4C98CBC1FA117EB2622CA0C7F"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_921EDD2B94385615842EEFCCCEED89C5"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:NPOI.OpenXml4Net, Version=2.5.5.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_81E3DCF4C98CBC1FA117EB2622CA0C7F"
-                    {
-                    "Name" = "8:NPOI.OpenXml4Net.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:NPOI.OpenXml4Net.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.Structures.Model.dll"
+            "TargetName" = "8:Tekla.Structures.Model.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1189,24 +505,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_957BE4600E5A0267E2E5DE2DDA206FD9"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_A5AC8B1205E25B45936965EBB6CC4843"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures.Model, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_957BE4600E5A0267E2E5DE2DDA206FD9"
-                    {
-                    "Name" = "8:Tekla.Structures.Model.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.Model.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.Structures.Plugins.dll"
+            "TargetName" = "8:Tekla.Structures.Plugins.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1220,24 +525,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_9D3C3A37D1055B448F376B6D713261F8"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_30743C9A692D53F096D288A5B5649152"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Technology.Rkit, Version=2.1.4.14283, Culture=neutral, PublicKeyToken=a70cba4ef557ee03, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_9D3C3A37D1055B448F376B6D713261F8"
-                    {
-                    "Name" = "8:Tekla.Technology.Rkit.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Technology.Rkit.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\Tekla.Technology.Scripting.Plugins.dll"
+            "TargetName" = "8:Tekla.Technology.Scripting.Plugins.dll"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1251,24 +545,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_A64AFDFBE0E57ADDF9E1C1A56B12593E"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_4222715FF06A4DA2B912DB7B90D81693"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.BIM.Utilities, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_A64AFDFBE0E57ADDF9E1C1A56B12593E"
-                    {
-                    "Name" = "8:Tekla.BIM.Utilities.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.BIM.Utilities.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\CreateModuel.exe"
+            "TargetName" = "8:CreateModuel.exe"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1282,24 +565,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_AC7B5A63819D98D901E315D8A2D21A18"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_FADDFEAF543D5AB5ADEFA9C414B13F26"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.BIM.Geometry, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_AC7B5A63819D98D901E315D8A2D21A18"
-                    {
-                    "Name" = "8:Tekla.BIM.Geometry.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.BIM.Geometry.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\CreateModuel.exe.config"
+            "TargetName" = "8:CreateModuel.exe.config"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1313,24 +585,13 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_B0E222C738DA9C15C55C7B3B2DE4C7E3"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_7A73234F3FD1579CAF3FE218F0A52491"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Akit5, Version=5.7.0.0, Culture=neutral, PublicKeyToken=a70cba4ef557ee03, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_B0E222C738DA9C15C55C7B3B2DE4C7E3"
-                    {
-                    "Name" = "8:Akit5.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Akit5.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\CreateModuel\\bin\\Release\\build-info.json"
+            "TargetName" = "8:build-info.json"
             "Tag" = "8:"
             "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Condition" = "8:"
@@ -1344,289 +605,10 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_BFF6CD76235C9D0DF4B01B983BB80962"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:NPOI, Version=2.5.5.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_BFF6CD76235C9D0DF4B01B983BB80962"
-                    {
-                    "Name" = "8:NPOI.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:NPOI.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_C075CFA5861106F620DFE4204473E51F"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures.Drawing, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_C075CFA5861106F620DFE4204473E51F"
-                    {
-                    "Name" = "8:Tekla.Structures.Drawing.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.Drawing.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_D1FF698A984C12B128DE9844F91CB0FE"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:System.Data.SQLite, Version=1.0.114.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=AMD64"
-                "ScatterAssemblies"
-                {
-                    "_D1FF698A984C12B128DE9844F91CB0FE"
-                    {
-                    "Name" = "8:System.Data.SQLite.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:System.Data.SQLite.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_E04B1471B62F71718AFA561960EF6409"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Technology.Serialization, Version=1.0.0.0, Culture=neutral, PublicKeyToken=a70cba4ef557ee03, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_E04B1471B62F71718AFA561960EF6409"
-                    {
-                    "Name" = "8:Tekla.Technology.Serialization.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Technology.Serialization.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_E4B4A3F4A8EF140C28BC10AA4716BB1E"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures.Catalogs, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_E4B4A3F4A8EF140C28BC10AA4716BB1E"
-                    {
-                    "Name" = "8:Tekla.Structures.Catalogs.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.Catalogs.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_F2BA12719BC82B7A6C77950E59465FE6"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:NPOI.OOXML, Version=2.5.5.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_F2BA12719BC82B7A6C77950E59465FE6"
-                    {
-                    "Name" = "8:NPOI.OOXML.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:NPOI.OOXML.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures.Geometry3d.Compatibility, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_F8093CB4B42620B2E7A7FF8CDF5BCCA6"
-                    {
-                    "Name" = "8:Tekla.Structures.Geometry3d.Compatibility.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.Geometry3d.Compatibility.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_F880BC4628DC146D31F990CAD48C3939"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures.Plugins, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_F880BC4628DC146D31F990CAD48C3939"
-                    {
-                    "Name" = "8:Tekla.Structures.Plugins.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.Plugins.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_FD8D37048519EDB9CA7D907E672AA48F"
-            {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:TRUE"
-            "AssemblyAsmDisplayName" = "8:Tekla.Structures.Datatype, Version=2016.0.0.0, Culture=neutral, PublicKeyToken=2f04dbe497b71114, processorArchitecture=MSIL"
-                "ScatterAssemblies"
-                {
-                    "_FD8D37048519EDB9CA7D907E672AA48F"
-                    {
-                    "Name" = "8:Tekla.Structures.Datatype.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:Tekla.Structures.Datatype.dll"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
-            "IsolateTo" = "8:"
-            }
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_FEE325FC0FEC41D080699B49DBF272FB"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_7647610F6AF95A50AD048E9C566D53BB"
             {
             "SourcePath" = "8:..\\CreateModuel\\H_Profile_Standard.txt"
             "TargetName" = "8:H_Profile_Standard.txt"
@@ -1674,7 +656,7 @@
                 {
                     "{9EF0B969-E518-4E46-987F-47570745A589}:_B9BFB9A841274E8E8FA4A6B35D4DAA08"
                     {
-                    "Name" = "8:打包程序"
+                    "Name" = "8:CreateTeklaModel"
                     "AlwaysCreate" = "11:FALSE"
                     "Condition" = "8:"
                     "Transitive" = "11:FALSE"
@@ -1700,28 +682,42 @@
         }
         "LaunchCondition"
         {
+            "{B26CFB94-18E3-45BF-8D42-933BDAF5E76C}:_E176982250504733A68400ED45827880"
+            {
+            "Name" = "8:.NET Framework 4.7.2 or later"
+            "Condition" = "8:Installed OR NETFRAMEWORK472 >= \"#461808\""
+            "Message" = "8:请先安装 .NET Framework 4.7.2 或更高版本。"
+            }
         }
         "Locator"
         {
+            "{328616F4-3D88-44AA-B041-F8100F0FDCF1}:_09D1B3DF81C74DD2A34B4DB4C3C633A8"
+            {
+            "Name" = "8:Search for .NET Framework release"
+            "Root" = "2:1"
+            "RegKey" = "8:SOFTWARE\\Microsoft\\NET Framework Setup\\NDP\\v4\\Full"
+            "Value" = "8:Release"
+            "Property" = "8:NETFRAMEWORK472"
+            }
         }
         "MsiBootstrapper"
         {
         "LangId" = "3:2052"
-        "RequiresElevation" = "11:FALSE"
+        "RequiresElevation" = "11:TRUE"
         }
         "Product"
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:CreateTeklaModel"
-        "ProductCode" = "8:{B1F2166C-296C-474B-BE58-A86B4759AE01}"
-        "PackageCode" = "8:{3560A271-A0BB-4E7A-872E-A73AD2538B9C}"
+        "ProductCode" = "8:{56271D32-878A-4280-8702-CD47E6BE1C5F}"
+        "PackageCode" = "8:{62A9DD6C-3BDA-4C31-AC15-4B4319B8EBF0}"
         "UpgradeCode" = "8:{82F284A2-88D6-4F85-998E-E64E4CF2848F}"
         "AspNetVersion" = "8:4.0.30319.0"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:TRUE"
-        "ProductVersion" = "8:3.9.9"
+        "ProductVersion" = "8:3.9.12"
         "Manufacturer" = "8:GBS_Software"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
@@ -1836,7 +832,7 @@
         {
             "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_4833CD97645B4A82A94AB7C234DB8F5E"
             {
-            "Name" = "8:CreateModuelSetup"
+            "Name" = "8:快速生成模型"
             "Arguments" = "8:"
             "Description" = "8:"
             "ShowCmd" = "3:1"
@@ -1844,20 +840,6 @@
             "Transitive" = "11:FALSE"
             "Target" = "8:_4222715FF06A4DA2B912DB7B90D81693"
             "Folder" = "8:_B9BFB9A841274E8E8FA4A6B35D4DAA08"
-            "WorkingFolder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Icon" = "8:"
-            "Feature" = "8:"
-            }
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_875B4188068E4714BE74DD832B5AD256"
-            {
-            "Name" = "8:Shortcut to 卸载程序.exe"
-            "Arguments" = "8:/x {1743BB10-6436-4584-AC7E-6C339FB7836F}"
-            "Description" = "8:"
-            "ShowCmd" = "3:1"
-            "IconIndex" = "3:0"
-            "Transitive" = "11:FALSE"
-            "Target" = "8:_26095DA8F26544D08B28A55789F5A25C"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "WorkingFolder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Icon" = "8:"
             "Feature" = "8:"
@@ -1872,20 +854,6 @@
             "Transitive" = "11:FALSE"
             "Target" = "8:_4222715FF06A4DA2B912DB7B90D81693"
             "Folder" = "8:_BD8813A866AC4A09B567BD8146914874"
-            "WorkingFolder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Icon" = "8:"
-            "Feature" = "8:"
-            }
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_EC58561E6952439C97C1E0A678E66027"
-            {
-            "Name" = "8:Shortcut to 卸载程序.exe"
-            "Arguments" = "8:/x {1743BB10-6436-4584-AC7E-6C339FB7836F}"
-            "Description" = "8:"
-            "ShowCmd" = "3:1"
-            "IconIndex" = "3:0"
-            "Transitive" = "11:FALSE"
-            "Target" = "8:_26095DA8F26544D08B28A55789F5A25C"
-            "Folder" = "8:_B9BFB9A841274E8E8FA4A6B35D4DAA08"
             "WorkingFolder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
             "Icon" = "8:"
             "Feature" = "8:"
@@ -2289,34 +1257,6 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_4222715FF06A4DA2B912DB7B90D81693"
-            {
-            "SourcePath" = "8:..\\CreateModuel\\obj\\Debug\\CreateModuel.exe"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_C59D09927A9F47BC8B1AE657DE34BB68"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:"
-            "OutputGroupCanonicalName" = "8:Built"
-            "OutputProjectGuid" = "8:{A073F518-1013-4A07-9F37-6DE6C35A93DE}"
-            "ShowKeyOutput" = "11:TRUE"
-                "ExcludeFilters"
-                {
-                }
-            }
         }
     }
 }

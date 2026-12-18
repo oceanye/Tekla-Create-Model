@@ -1,0 +1,40 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Target Name="GenerateBuildIdentity" BeforeTargets="BeforeCompile">
+    <Exec Command="git rev-parse HEAD" WorkingDirectory="$(MSBuildProjectDirectory)\.."
+          ConsoleToMSBuild="true" IgnoreExitCode="true" StandardOutputImportance="Low">
+      <Output TaskParameter="ConsoleOutput" PropertyName="BuildGitCommit" />
+      <Output TaskParameter="ExitCode" PropertyName="BuildGitExitCode" />
+    </Exec>
+    <Exec Command="git status --porcelain --untracked-files=normal" WorkingDirectory="$(MSBuildProjectDirectory)\.."
+          ConsoleToMSBuild="true" IgnoreExitCode="true" StandardOutputImportance="Low">
+      <Output TaskParameter="ConsoleOutput" PropertyName="BuildGitStatus" />
+      <Output TaskParameter="ExitCode" PropertyName="BuildGitStatusExitCode" />
+    </Exec>
+    <PropertyGroup>
+      <BuildGitCommit Condition="'$(BuildGitExitCode)' != '0'">unknown</BuildGitCommit>
+      <BuildDirty Condition="'$(BuildGitStatus)' == '' and '$(BuildGitStatusExitCode)' == '0'">false</BuildDirty>
+      <BuildDirty Condition="'$(BuildDirty)' == ''">true</BuildDirty>
+      <BuildDirtySuffix Condition="'$(BuildDirty)' == 'true'">.dirty</BuildDirtySuffix>
+      <BuildTimestampUtc>$([System.DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ'))</BuildTimestampUtc>
+      <BuildInformationalVersion>$(ProductVersion)+$(BuildGitCommit)$(BuildDirtySuffix)</BuildInformationalVersion>
+      <BuildInfoFile>$(MSBuildProjectDirectory)\obj\$(Configuration)\build-info.json</BuildInfoFile>
+    </PropertyGroup>
+    <ItemGroup>
+      <BuildVersionAttribute Include="System.Reflection.AssemblyVersionAttribute">
+        <_Parameter1>$(ProductVersion).0</_Parameter1>
+      </BuildVersionAttribute>
+      <BuildVersionAttribute Include="System.Reflection.AssemblyFileVersionAttribute">
+        <_Parameter1>$(ProductVersion).0</_Parameter1>
+      </BuildVersionAttribute>
+      <BuildVersionAttribute Include="System.Reflection.AssemblyInformationalVersionAttribute">
+        <_Parameter1>$(BuildInformationalVersion)</_Parameter1>
+      </BuildVersionAttribute>
+    </ItemGroup>
+    <WriteCodeFragment Language="C#" AssemblyAttributes="@(BuildVersionAttribute)"
+                       OutputFile="$(IntermediateOutputPath)BuildVersion.g.cs">
+      <Output TaskParameter="OutputFile" ItemName="Compile" />
+    </WriteCodeFragment>
+    <WriteLinesToFile File="$(BuildInfoFile)" Overwrite="true" Encoding="UTF-8"
+      Lines="{ &quot;schemaVersion&quot;: 1, &quot;product&quot;: &quot;CreateTeklaModel&quot;, &quot;version&quot;: &quot;$(ProductVersion)&quot;, &quot;gitCommit&quot;: &quot;$(BuildGitCommit)&quot;, &quot;dirty&quot;: $(BuildDirty), &quot;configuration&quot;: &quot;$(Configuration)&quot;, &quot;architecture&quot;: &quot;$(PlatformTarget)&quot;, &quot;buildTimeUtc&quot;: &quot;$(BuildTimestampUtc)&quot;, &quot;teklaApi&quot;: &quot;2016&quot; }" />
+  </Target>
+</Project>
