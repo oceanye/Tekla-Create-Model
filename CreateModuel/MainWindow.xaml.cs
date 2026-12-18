@@ -35,6 +35,8 @@ using Weld = Tekla.Structures.Model.Weld;
 using MessageBox = System.Windows.MessageBox;
 using System.Drawing;
 using System.Data.Common;
+using Polygon = Tekla.Structures.Model.Polygon;
+using static Tekla.Structures.Model.BaseRebarGroup;
 
 
 namespace TestTekla
@@ -253,7 +255,15 @@ namespace TestTekla
             {
                 Model myModel = new Model();
                 string path = myModel.GetInfo().ModelPath + "\\";
-                CreateNewProfileFile(path, PList);
+                try
+                {
+                    CreateNewProfileFile(path, PList);
+                }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show("检查截面命名 \n"+ex);
+                    }
+
                 //ShowForm sf = new TestTekla.ShowForm(PList);
                 //sf.ShowDialog();
 
@@ -1047,6 +1057,8 @@ namespace TestTekla
             beam_C1.EndPointOffset.Dz = -tf;
             beam_C1.Insert();
 
+
+
             Beam beam_C2 = new Beam();
 
             beam_C2.Profile.ProfileString = (H - 2 * tf).ToString() + "*" + (B / 2 - tw / 2).ToString();
@@ -1061,6 +1073,146 @@ namespace TestTekla
             beam_C2.EndPointOffset.Dz = -tf;
             beam_C2.Insert();
 
+
+            String d_V = RG_V_TextBox.Text;
+            String d_H = RG_H_TextBox.Text;
+
+            int d_V_spacing = Convert.ToInt32(RG_V_Sp_TextBox.Text);
+            int d_H_spacing = Convert.ToInt32(RG_H_Sp_TextBox.Text);
+
+
+            //钢筋
+            RebarGroup RG_V1 = new RebarGroup();
+
+            Vector C1 = new Vector();
+            C1 = Vector.Cross(new Vector(beam_C1.StartPoint-beam_C1.EndPoint),new Vector(0,0,1));
+            C1 = C1.GetNormal();
+
+            RG_V1.Father = beam_C1;
+            RG_V1.Name = "1";
+            // 水平钢筋
+            RG_V1.Size = d_V; 
+            double L_C = Distance.PointToPoint(beam_C1.StartPoint, beam_C1.EndPoint);
+
+            ArrayList OnPlaneOffsetArray = new ArrayList();
+            OnPlaneOffsetArray.Add(15.0);
+            RG_V1.OnPlaneOffsets = OnPlaneOffsetArray;// 50-距离外边距离
+            //RG_V1.FromPlaneOffset = -d_V / 2;//;
+            //RG_V1.StartPointOffsetValue = -offset_W;kl-[ujy67yjutkkioof0pplg 
+            //RG_V1.EndPointOffsetValue = -offset_W; // 最后一个End
+
+            //RG_Section.SpacingType = BaseRebarGroup.RebarGroupSpacingTypeEnum.SPACING_TYPE_TARGET_SPACE;
+
+            ArrayList SpacingArray_V = new ArrayList();
+           
+            List<double> List_Array = new List<double>();
+            double value = 50; //第一道50
+            while (value < L_C-50) //最后一道50
+            {
+                if (value < L_C / 3 || (value > L_C * 2 / 3)) //加密区
+                {
+                    SpacingArray_V.Add(d_V_spacing);
+                    value = value + d_V_spacing;
+                }
+                else
+                {
+                    SpacingArray_V.Add(150);
+                    value = value + 150;
+                }
+            }
+            //double V_add = Math.Round((L_C-SpacingArray_V.Cast<double>().Sum())/2,0);
+            //if (V_add>0)
+            //SpacingArray_V.Insert(0, V_add);
+
+            //SpacingArray_V.RemoveAt(-1);//最后一位越界，删除
+            //SpacingArray.RemoveAt(0);
+
+            RG_V1.SpacingType = BaseRebarGroup.RebarGroupSpacingTypeEnum.SPACING_TYPE_EXACT_SPACINGS;
+            RG_V1.Spacings = SpacingArray_V;//.Add(200);
+
+            RG_V1.StartPoint = beam_C1.StartPoint;
+            RG_V1.EndPoint = beam_C1.EndPoint;
+
+            RG_V1.Grade = "HRB400";
+            RG_V1.RadiusValues.Add(0.0);
+            RG_V1.Class = 2;
+
+            Polygon Polygon = new Polygon();
+            Polygon.Points.Add(beam_C1.StartPoint+C1*(B/2)-new Vector(0,0,tf));
+            Polygon.Points.Add(beam_C1.StartPoint + C1 * (B / 2) - new Point(0, 0, H-tf));
+            RG_V1.Polygons.Add(Polygon);
+            RG_V1.Insert();//左侧竖直
+
+
+            RG_V1.Father = beam_C2;
+            OnPlaneOffsetArray = new ArrayList();
+            OnPlaneOffsetArray.Add(-15.0-Convert.ToDouble(d_V));
+            RG_V1.OnPlaneOffsets = OnPlaneOffsetArray;// new ArrayList { B / 2 - 50 - 10 };
+
+            Polygon = new Polygon();
+            Polygon.Points.Add(beam_C1.StartPoint + (-1)*C1 * (B / 2) - new Vector(0, 0, tf));
+            Polygon.Points.Add(beam_C1.StartPoint + (-1)*C1 * (B / 2) - new Point(0, 0, H - tf));
+            RG_V1.Polygons[0]=(Polygon);
+
+            RG_V1.Insert();//右侧竖直
+
+
+            //水平钢筋
+            RebarGroup RG_H1 = new RebarGroup();
+            RG_H1.Father = beam_C1;
+ 
+            RG_H1.Name = "2";// 水平钢筋
+            RG_H1.Size = d_H;
+            double H_C = H-2*tf;
+
+            OnPlaneOffsetArray = new ArrayList();
+            OnPlaneOffsetArray.Add(-20.0);
+            RG_H1.OnPlaneOffsets=OnPlaneOffsetArray;// 50-距离外边距离
+                                                      //RG_V1.FromPlaneOffset = -d_V / 2;//;
+                                                      //RG_V1.StartPointOffsetValue = -offset_W;
+                                                      //RG_V1.EndPointOffsetValue = -offset_W; // 最后一个End
+
+
+            ArrayList SpacingArray_H = new ArrayList();
+            int H_step = (d_H_spacing);
+            value = (H % H_step) / 2;
+
+            while (value < H_C)
+            {
+                SpacingArray_H.Add(value);
+                value = value + H_step;
+            }
+            //SpacingArray.RemoveAt(0);
+
+            RG_H1.SpacingType = BaseRebarGroup.RebarGroupSpacingTypeEnum.SPACING_TYPE_TARGET_SPACE;
+            RG_H1.Spacings.Add(100);//.Add(200);
+
+            RG_H1.ExcludeType = BaseRebarGroup.ExcludeTypeEnum.EXCLUDE_TYPE_BOTH;
+
+            RG_H1.StartPoint = beam_C1.StartPoint;
+            RG_H1.EndPoint = beam_C1.StartPoint-new Point(0,0,H);
+
+            RG_H1.Grade = "HRB400";
+            RG_H1.RadiusValues.Add(0.0);
+            RG_H1.Class = 3;
+
+            Polygon = new Polygon();
+            Polygon.Points.Add(beam_C1.StartPoint + C1 * (B / 2) - new Vector(0, 0, tf));
+            Polygon.Points.Add(beam_C1.EndPoint + C1 * (B / 2) - new Vector(0, 0, tf));
+            RG_H1.Polygons.Add(Polygon);
+            RG_H1.Insert();
+
+
+            OnPlaneOffsetArray = new ArrayList();
+            OnPlaneOffsetArray.Add(20.0);
+            RG_H1.OnPlaneOffsets = OnPlaneOffsetArray;
+
+            Polygon = new Polygon();
+            Polygon.Points.Add(beam_C1.StartPoint - C1 * (B / 2) - new Vector(0, 0, tf));
+            Polygon.Points.Add(beam_C1.EndPoint - C1 * (B / 2) - new Vector(0, 0, tf));
+            RG_H1.Polygons[0] = (Polygon);
+
+            RG_H1.Insert();
 
             // Create main assembly
             Assembly mainAssembly = beam_C1.GetAssembly();
@@ -1368,6 +1520,7 @@ namespace TestTekla
 
                 if (section_type.Contains('H'))
                 {
+
                     double H = Convert.ToDouble(section_size.Split('*')[0]);
                     double W = Convert.ToDouble(section_size.Split('*')[1]);
                     double F = Convert.ToDouble(section_size.Split('*')[2]);
@@ -1634,7 +1787,7 @@ namespace TestTekla
         public void time_check()
         {
             DateTime dt = DateTime.Now;
-            if (dt > Convert.ToDateTime("2024-12-31"))
+            if (dt > Convert.ToDateTime("2025-12-31"))
             {
                 MessageBox.Show("测试版本已更新调整，请联系相关工程师。");
                 Close();
@@ -2101,36 +2254,7 @@ namespace TestTekla
 
         private void button_hole_pipe_Click(object sender, RoutedEventArgs e)
         {
-
-            #region 筛选梁上留设洞口
-            Model myModel = new Model();
-
-            List<Tekla.Structures.Model.Beam> objectToSelectBeam = new List<Tekla.Structures.Model.Beam>();
-
-            ModelObjectSelector selector = new ModelObjectSelector();
-
-            // 获取当前选中的对象
-            ModelObjectEnumerator selectedObjects = selector.GetSelectedObjects();
-
-            // 历遍每个选中的对象
-            while (selectedObjects.MoveNext())
-            {
-                Beam selectedBeam = new Beam();
-                Beam item = selectedObjects.Current as Beam;
-
-                try
-                {
-
-
-                    //ModelObjectEnumerator myEnumHole = myModel.GetModelObjectSelector().GetAllObjectsWithType(Tekla.Structures.Model.ModelObject.ModelObjectEnum.hole);
-
-
-                }
-                catch (Exception ex) { }
-
-            }
-
-            #endregion 筛选梁上洞口
+            //打开路径下文件 HOLE_PIPE_
 
         }
     }
